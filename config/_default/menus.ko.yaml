@@ -24,19 +24,29 @@ main:
     weight: 40
 
   - parent: project
-    name: AFF 진단 시스템
-    url: 'https://github.com/tunho/aff-diagnosis-system'
+    name: "WACV 2027"
+    pageRef: /research/selective-calibration
     weight: 41
 
   - parent: project
-    name: 무릎각 잔차 보정
-    url: 'https://github.com/tunho/squat-knee-residual-correction'
+    name: "스쿼트 동작의 분포 밖 탐지"
+    pageRef: /research/squat-ood
     weight: 42
 
   - parent: project
-    name: 갑상선 영양제 CDSS
-    url: 'https://github.com/tunho/thyroid-supplement-cdss'
+    name: "무릎각 잔차 보정 선행 연구"
+    pageRef: /research/residual-correction
     weight: 43
+
+  - parent: project
+    name: "비전형 대퇴골골절 진단 보조 시스템"
+    pageRef: /research/aff-system
+    weight: 44
+
+  - parent: project
+    name: "갑상선 영양제 의사결정 지원"
+    pageRef: /research/thyroid-cdss
+    weight: 45
 
   - name: 부가 정보
     identifier: resources

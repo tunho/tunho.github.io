@@ -17,11 +17,11 @@ sections:
     content:
       title: '<span style="white-space: nowrap;">안녕하세요, 이준호입니다.</span>'
       primary_action:
-        text: '자세히 보기'
-        url: /blog/my-introduce
+        text: "WACV 연구 보기"
+        url: /research/selective-calibration/
         icon: user
       secondary_action:
-        text: '이력서 보기'
+        text: '기존 이력서 (PDF)'
         url: '/resume.pdf'
         icon: document-text
 
@@ -40,9 +40,9 @@ sections:
   - block: stats
     content:
       items:
-        - statistic: 'KIISE 2026'
+        - statistic: 'WACV 2027'
           description: |
-            OOD 안전성 연구 게재 확정
+            단안 무릎각 선택적 보정 · 제1저자 채택
         - statistic: '의료 CV · Pose'
           description: |
             의료영상 검출 · 인체 자세추정 · OOD 안전성
@@ -61,17 +61,7 @@ sections:
       items:
         # --- 👇 아이템을 이렇게 하나만 남깁니다 ---
         - title: '안녕하세요, 이준호입니다 👋'
-          text: '의료 컴퓨터비전·인체 자세추정과 LLM·RAG, 두 축에서 신뢰할 수 있는 의료 AI를 연구하는 학부연구생입니다.'
-
-          feature_icon: check
-          features:
-            - '🏅 KIISE 2026 게재 확정 — OOD(분포 외) 안전성 연구'
-            - '소속: 전북대학교 컴퓨터인공지능학부 · MacsLAB(의료 AI 연구실) 학부연구생'
-            - '의료 CV · 인체 자세추정(Human Pose): 의료영상 병변 검출 · 3D 자세추정 — OOD 안전성, AFF 진단, 무릎각 보정'
-            - 'LLM · RAG: 임상 의사결정 지원 · 근거 검색 — 갑상선 CDSS, Healthcare RAG, Agentic CGR'
-            - '이메일: tjens2322@gmail.com · GitHub: github.com/tunho'
-
-          # 'assets/media/' 폴더에 있는 본인 사진 파일명
+          text: "전북대학교 컴퓨터인공지능학부 MacsLAB 학부연구생 이준호입니다. 한 대의 카메라로 움직임을 분석할 때, 추정한 관절 각도를 언제 보정하고 언제 그대로 두어야 하는지 연구합니다."
           image: my-image.jpg
 
           # 버튼은 GitHub 프로필 등 원하는 링크로 연결
@@ -91,27 +81,30 @@ sections:
       items:
         - name: 의료 컴퓨터비전 (Medical CV)
           icon: cpu-chip
-          description: DICOM 의료영상에서 병변을 검출하고, 임상에서 신뢰할 수 있는 진단 모델을 연구합니다.
+          description: 연구실 검출 모델을 DICOM 뷰어에 연결해 원본 영상 위에서 병변 후보를 검토할 수 있게 합니다.
         - name: 인체 자세추정 (Human Pose)
           icon: user
           description: 단일 RGB 카메라 기반 3D 자세추정의 오차를 보정하고, 운동·재활 분석에 적용합니다.
         - name: 불확실성 · OOD 안전성
           icon: shield-check
-          description: MC-Dropout 등으로 예측 불확실성을 정량화하고, 분포 밖(OOD) 입력을 안전하게 걸러냅니다.
+          description: MC-Dropout 등으로 예측 불확실성을 정량화하고, 분포 밖(OOD) 동작을 얼마나 잘 식별하는지 평가합니다.
         - name: LLM · RAG / 임상 의사결정 지원
           icon: chat-bubble-left-right
           description: 근거에 정합된 검색·판정 시스템을 설계하고, LLM 환각을 줄이는 결정론적 구조를 연구합니다.
         - name: 풀스택 · 배포
           icon: computer-desktop
-          description: FastAPI·Vue·AWS로 연구 모델을 실제 동작하는 임상 적용 시스템으로 구현합니다.
+          description: FastAPI·Vue·AWS로 연구 모델을 영상 검토 및 의사결정 지원 시스템으로 구현합니다.
         - name: 연구 협업
           icon: users
           description: 연구실·의대·간호대 협업 환경에서 데이터와 코드를 통해 정확하고 재현 가능한 결과를 도출합니다.
   - block: markdown
     id: project-title
     content:
-      title: 프로젝트
-      text: ''
+      title: "대표 연구 · WACV 2027"
+      text: |
+        **Learning When to Correct: Selective Calibration for Monocular Kinematics** · 제1저자, 본회의 채택. 스쿼트 영상에서 보정 전 무릎각이 이미 정확한 프레임을 보존하는 방법을 연구했습니다.
+
+        [방법과 평가 결과](/research/selective-calibration/)
     design:
       css_class: 'text-center pb-0'
 
@@ -120,70 +113,57 @@ sections:
     content:
       title: ''
       items:
-        - title: 스쿼트 OOD 안전성 평가
-          text: '단일 RGB 카메라 스쿼트 자세 분석에서 MC-Dropout(BCNN1D)으로 예측 불확실성을 추정해, 학습 분포 밖(OOD) 동작을 스스로 기각하는 안전성 평가 연구입니다. **제1저자·발표자**로 수행했으며 KIISE 2026 게재가 확정되었습니다. [📄 KIISE 2026 포스터 보기](/ood-poster-kiise2026.pdf)'
-          feature_icon: check
-          features:
-            - '🏅 제1저자 · KIISE 2026 게재 확정 (지도: 이경수 교수)'
-            - 'MC-Dropout(BCNN1D) T회 샘플링으로 epistemic 불확실성 추정 → OOD 동작 기각'
-            - '핵심 발견: ID 정확도 ≠ OOD 탐지력 — 정확도 1위 ConvNeXt1D(90.1%) vs OOD AUROC 1위 BCNN1D(74.8/75.1%)'
-            - '결정론적 4종(ResNet/ConvNeXt/Transformer/Mamba 1D)과 동일 조건 비교 · 5-fold (ID 712 + OOD 298)'
+        - title: "스쿼트 동작의 분포 밖 탐지"
+          text: "KIISE KCC 2026 게재 확정 · 제1저자, 포스터 발표자. 익숙한 동작에서 정확도가 가장 높았던 ConvNeXt1D와 낯선 동작 탐지에서 가장 뛰어났던 BCNN1D를 비교했습니다."
           image: proj-ood.png
           button:
-            text: GitHub에서 보기
-            url: 'https://github.com/tunho/kiise_paper_2026'
-        - title: AFF 진단 시스템
-          text: '비전형 대퇴골골절(AFF) 검출 딥러닝 모델을 의료진이 실제 임상에서 사용할 수 있는 웹 진단 시스템으로 구현한 풀스택 프로젝트입니다. 연구실에서 학습한 모델을 배포 가능한 제품으로 전환하는 시스템 엔지니어링을 담당했습니다.'
-          feature_icon: check
-          features:
-            - '의료영상 뷰어: Vue 3 + TypeScript, DICOM 파싱·렌더링, Window/Level·mm 단위 룰러 측정'
-            - 'AI 추론 서버: FastAPI 3단계 파이프라인(부위 분류 → 대퇴골 검출 → AFF 병변 검출) 통합·서빙'
-            - '배포: AWS EC2, Express 프록시, CORS·IP 화이트리스트 접근 제어'
-          image: proj-aff.png
-          button:
-            text: GitHub에서 보기
-            url: 'https://github.com/tunho/aff-diagnosis-system'
-        - title: 무릎각 잔차 보정 연구
-          text: '단안 카메라 3D 자세추정(MediaPipe)의 체계적인 무릎각 오차를 잔차 학습으로 보정하는 연구입니다. 4개 독립 데이터셋(84명)에서 LOSO·LODO 프로토콜로 검증했으며, IEEE JBHI 저널 투고를 준비 중입니다.'
-          feature_icon: check
-          features:
-            - '📝 IEEE JBHI(J. Biomedical and Health Informatics) 저널 투고 준비 중'
-            - 'ExtraTrees 회귀로 (정답각 − 예측각) 잔차를 학습해 보정'
-            - '무릎각 MAE 13.74° → 8.47°(+38.4%), 임상적으로 중요한 깊은 굴곡 구간(<110°)에서 +43.5%'
-            - '80–130° 임계값 스윕에서 일관된 성능(Δ<3%p) — 체리피킹이 아닌 견고한 개선'
+            text: 프로젝트 상세
+            url: /research/squat-ood/
+        - title: "무릎각 잔차 보정 선행 연구"
+          text: "MediaPipe의 추정 오차를 학습하는 잔차 회귀를 평가했습니다. 네 데이터셋 84명의 통합 평가에서 무릎각 MAE가 13.74°에서 8.47°로 줄었습니다."
           image: proj-squat.png
           button:
-            text: GitHub에서 보기
-            url: 'https://github.com/tunho/squat-knee-residual-correction'
-        - title: 갑상선 영양제 CDSS
-          text: '갑상선 질환자의 영양제 복용 안전성·근거를 결정론적 규칙 엔진으로 판정하고, LLM은 판정 이후 자연어 설명 생성에만 사용하는 임상 의사결정 지원 서비스입니다.'
-          feature_icon: check
-          features:
-            - '안전성 엔진: 24개 카테고리 / 34개 규칙, CRITICAL 경고는 판정 전 조기 차단'
-            - '6-class 결정론적 판정으로 재현·추적 가능, 모든 판정을 감사 로그(JSONL)로 기록'
-            - 'PubMed·식약처 공공데이터 연동, Docker·Render 배포 + GitHub Actions CI'
+            text: 프로젝트 상세
+            url: /research/residual-correction/
+        - title: "비전형 대퇴골골절 진단 보조 시스템"
+          text: "DICOM 뷰어를 개발하고 연구실의 검출 모델을 FastAPI로 서빙해 의심 병변을 원본 X-ray 위에 표시했습니다."
+          image: proj-aff.png
+          button:
+            text: 프로젝트 상세
+            url: /research/aff-system/
+        - title: "갑상선 영양제 의사결정 지원"
+          text: "PubMed에서 논문을 검색하고, 환자 상태와 성분에 규칙을 적용해 판정한 뒤, 언어 모델이 그 결과를 설명하는 상담 흐름을 구현했습니다."
           image: proj-thyroid.png
           button:
-            text: GitHub에서 보기
-            url: 'https://github.com/tunho/thyroid-supplement-cdss'
+            text: 프로젝트 상세
+            url: /research/thyroid-cdss/
 
     design:
       # Section background color (CSS class)
       css_class: 'bg-gray-100 dark:bg-gray-900'
 
+  - block: markdown
+    id: more-projects
+    content:
+      title: "다른 프로젝트"
+      text: |
+        - **AIGO 농지 건물 탐지.** 캡스톤 팀원으로 참여했습니다. 팀은 드론 영상의 건물 윤곽과 지적·등록 정보를 대조해 농지 위 건물 295동을 현장 확인 후보 147동으로 좁혔습니다. [팀 프로젝트](https://github.com/tunho/aigo-farmland-building-detection)
+
+        - **WikIR 검색 엔진.** 정보검색 과목에서 영문 위키백과 문서 369,721개를 색인하고 BM25 랭킹과 RM3 질의 확장을 구현했습니다. [검색 코드](https://github.com/tunho/ir_project/blob/main/irsearch/searcher.py)
+
+        - **Healthcare RAG.** 간호대 협업으로 제공된 문서를 계층적으로 요약·검색해 간호 관련 질문의 답변 근거를 찾는 시스템을 개발했습니다.
+
+        - **Confidence-Gated Reflection.** 모델이 보고한 신뢰도와 남은 반복 예산을 이용해 답을 다시 검토할지 정하는 로직을 구현했습니다. [구현 코드](https://github.com/tunho/agentic-cgr/blob/main/cgr/pattern.py)
+
   - block: features
     id: experience
     content:
       title: '경력'
-      text: '데이터와 코드를 통해 가치를 만들어온 여정입니다.'
       items:
         - name: '메디컬 인공지능 학부연구생'
           icon: beaker
           description: |
-            전북대학교 MacsLAB · 의료 AI 연구실 (2025.07 - 현재)  
-            • OOD(분포 외) 안전성 연구 — KIISE 2026 게재 확정  
-            • 무릎각 잔차 보정 연구 — IEEE JBHI 저널 투고 준비 중  
-            • AFF 진단 웹 시스템 개발 · 딥러닝 논문 리딩 및 발표
+            전북대학교 MacsLAB · 2025년부터 자세추정의 오차와 불확실성을 연구하고, 의료영상 검토 도구를 개발하고 있습니다.
     design:
       spacing:
         padding: ['6rem', 0, 0, 0]

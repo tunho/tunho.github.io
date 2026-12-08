@@ -68,7 +68,7 @@ sections:
       items:
         # --- 👇 Keep a single item like this ---
         - title: 'Hello, I’m Junho Lee 👋'
-          text: "I’m Junho Lee, an undergraduate researcher at MacsLAB in the Department of Computer & Artificial Intelligence at Jeonbuk National University. I study when to correct a joint angle estimated from a single camera and when to trust the original measurement."
+          text: "I’m Junho Lee, an undergraduate researcher at MacsLAB in the Department of Computer & Artificial Intelligence at Jeonbuk National University. My interests are computer vision and medical AI. I evaluate how well models work and build software that puts the results to use."
           image: my-image.jpg
 
           # Link the button to your GitHub profile or any desired page

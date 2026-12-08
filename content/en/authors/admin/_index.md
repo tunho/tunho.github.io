@@ -30,7 +30,7 @@ organizations:
     url: https://jbnu.macs.or.kr/ko/
 
 # Short bio (displayed in user profile at end of posts)
-bio: "Undergraduate researcher at MacsLAB studying selective calibration of knee angles and the detection of unfamiliar movements."
+bio: "Undergraduate researcher at MacsLAB working on computer vision, medical AI, and software development."
 
 # Social Networking
 profiles:
@@ -50,6 +50,6 @@ highlight_name: true
 website: 'https://tunho.github.io/'
 ---
 
-I’m Junho Lee, an undergraduate researcher at MacsLAB in the Department of Computer & Artificial Intelligence at Jeonbuk National University. I study when to correct a joint angle estimated from a single camera and when to trust the original measurement.
+I’m Junho Lee, an undergraduate researcher at MacsLAB in the Department of Computer & Artificial Intelligence at Jeonbuk National University. My interests are computer vision and medical AI. I evaluate how well models work and build software that puts the results to use.
 
 [Research projects](/en/research/) · [More projects](/en/#more-projects)

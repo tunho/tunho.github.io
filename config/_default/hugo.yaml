@@ -27,7 +27,7 @@ languages:
     weight: 1
   en:
     # 이 부분에 기존 title을 옮깁니다.
-    title: page of Jun HO LEE # 영어 웹사이트 이름
+    title: Junho Lee # 영어 웹사이트 이름
     languageName: English
     contentDir: content/en
     weight: 2

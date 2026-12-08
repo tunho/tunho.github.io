@@ -23,11 +23,11 @@ sections:
     content:
       title: '<span style="white-space: nowrap;">Hello, I’m Junho Lee.</span>'
       primary_action:
-        text: 'Learn more'
-        url: '/en/blog/my-introduce'
+        text: "Read the WACV study"
+        url: /en/research/selective-calibration/
         icon: user
       secondary_action:
-        text: 'View Resume'
+        text: 'Earlier CV (Korean PDF)'
         url: '/resume-en.pdf'
         icon: document-text
 
@@ -46,9 +46,9 @@ sections:
   - block: stats
     content:
       items:
-        - statistic: 'KIISE 2026'
+        - statistic: 'WACV 2027'
           description: |
-            OOD safety research · accepted
+            First-author paper accepted · selective knee-angle calibration
         - statistic: 'Medical CV · Pose'
           description: |
             Medical-image detection · human pose · OOD safety
@@ -68,17 +68,7 @@ sections:
       items:
         # --- 👇 Keep a single item like this ---
         - title: 'Hello, I’m Junho Lee 👋'
-          text: 'An undergraduate researcher studying trustworthy medical AI along two tracks — Medical Computer Vision & Human Pose Estimation, and LLM · RAG.'
-
-          feature_icon: check
-          features:
-            - '🏅 Accepted at KIISE 2026 — OOD (out-of-distribution) safety research'
-            - 'Affiliation: Dept. of Computer & AI, JBNU · Undergraduate Researcher at MacsLAB (Medical AI Lab)'
-            - 'Medical CV & Human Pose: medical-image detection & 3D pose estimation — OOD safety, AFF diagnosis, knee-angle correction'
-            - 'LLM · RAG: clinical decision support & evidence retrieval — Thyroid CDSS, Healthcare RAG, Agentic CGR'
-            - 'Email: tjens2322@gmail.com · GitHub: github.com/tunho'
-
-          # Filename of your photo in the `assets/media/` folder
+          text: "I’m Junho Lee, an undergraduate researcher at MacsLAB in the Department of Computer & Artificial Intelligence at Jeonbuk National University. I study when to correct a joint angle estimated from a single camera and when to trust the original measurement."
           image: my-image.jpg
 
           # Link the button to your GitHub profile or any desired page
@@ -98,19 +88,19 @@ sections:
       items:
         - name: Medical Computer Vision
           icon: cpu-chip
-          description: I research lesion detection from DICOM medical images and diagnostic models that clinicians can trust.
+          description: I integrate detection models into DICOM viewers so reviewers can inspect suspected lesions on the original image.
         - name: Human Pose Estimation
           icon: user
           description: I correct the errors of single-RGB-camera 3D pose estimation and apply it to exercise and rehabilitation analysis.
         - name: Uncertainty · OOD Safety
           icon: shield-check
-          description: I quantify predictive uncertainty (e.g., MC-Dropout) and safely reject out-of-distribution inputs.
+          description: I quantify predictive uncertainty (e.g., MC-Dropout) and evaluate how well models detect out-of-distribution movements.
         - name: LLM · RAG / Clinical Decision Support
           icon: chat-bubble-left-right
           description: I design evidence-grounded retrieval and judgment systems, with deterministic structures that reduce LLM hallucination.
         - name: Full-Stack · Deployment
           icon: computer-desktop
-          description: I turn research models into working, clinically applicable systems with FastAPI, Vue, and AWS.
+          description: I turn research models into tools for image review and decision support with FastAPI, Vue, and AWS.
         - name: Research Collaboration
           icon: users
           description: I work across lab, medical-school, and nursing-school collaborations to deliver accurate, reproducible results through data and code.
@@ -118,8 +108,11 @@ sections:
   - block: markdown
     id: project-title
     content:
-      title: Projects
-      text: ''
+      title: "Featured research · WACV 2027"
+      text: |
+        **Learning When to Correct: Selective Calibration for Monocular Kinematics** · First author, accepted to the main conference. We studied how to preserve accurate knee angles while correcting other frames in squat videos.
+
+        [Method and evaluation](/en/research/selective-calibration/)
     design:
       css_class: 'text-center pb-0'
 
@@ -128,70 +121,57 @@ sections:
     content:
       title: ''
       items:
-        - title: Squat OOD Safety Evaluation
-          text: 'A safety-evaluation study for single-RGB-camera squat analysis that estimates predictive uncertainty with MC-Dropout (BCNN1D) to reject out-of-distribution (OOD) motions. I led this as **first author and presenter**; accepted at KIISE 2026. [📄 View the KIISE 2026 poster](/ood-poster-kiise2026.pdf)'
-          feature_icon: check
-          features:
-            - '🏅 First author · Accepted at KIISE 2026 (Advisor: Prof. Kyungsu Lee)'
-            - 'MC-Dropout (BCNN1D) T-sample inference estimates epistemic uncertainty → rejects OOD motions'
-            - 'Key finding: ID accuracy ≠ OOD detection — top accuracy ConvNeXt1D (90.1%) vs top OOD AUROC BCNN1D (74.8/75.1%)'
-            - 'Compared against 4 deterministic models (ResNet/ConvNeXt/Transformer/Mamba 1D), 5-fold (ID 712 + OOD 298)'
+        - title: "Detecting unfamiliar squat movements"
+          text: "First author and designated poster presenter, KIISE KCC 2026 (accepted). ConvNeXt1D classified familiar movements most accurately, while BCNN1D was best at detecting unfamiliar ones."
           image: proj-ood.png
           button:
-            text: View on GitHub
-            url: 'https://github.com/tunho/kiise_paper_2026'
-        - title: AFF Diagnosis System
-          text: 'A full-stack project that turns a deep-learning model for detecting Atypical Femoral Fractures (AFF) into a web-based diagnostic system usable by clinicians. I owned the system engineering that converts a lab-trained model into a deployable product.'
-          feature_icon: check
-          features:
-            - 'Medical viewer: Vue 3 + TypeScript, DICOM parsing/rendering, Window/Level and mm-scale ruler measurement'
-            - 'Inference server: FastAPI 3-stage pipeline (region classification → femur detection → AFF lesion detection)'
-            - 'Deployment: AWS EC2, Express proxy, CORS and IP-whitelist access control'
-          image: proj-aff.png
-          button:
-            text: View on GitHub
-            url: 'https://github.com/tunho/aff-diagnosis-system'
-        - title: Knee-Angle Residual Correction (Research)
-          text: 'Research that corrects the systematic knee-angle error of monocular 3D pose estimation (MediaPipe) via residual learning, validated across 4 independent datasets (84 subjects) with LOSO and LODO protocols. In preparation for submission to IEEE JBHI.'
-          feature_icon: check
-          features:
-            - '📝 In preparation for IEEE JBHI (J. Biomedical and Health Informatics)'
-            - 'An ExtraTrees regressor learns the residual (ground-truth angle − predicted angle) as a correction'
-            - 'Knee-angle MAE 13.74° → 8.47° (+38.4%), and +43.5% in the clinically important deep-flexion range (<110°)'
-            - 'Consistent across an 80–130° threshold sweep (Δ<3%p) — robust, not cherry-picked'
+            text: Project details
+            url: /en/research/squat-ood/
+        - title: "Earlier work on knee-angle residual correction"
+          text: "I evaluated residual learning for MediaPipe knee angles. Across four pooled datasets with 84 participants, MAE fell from 13.74° to 8.47°."
           image: proj-squat.png
           button:
-            text: View on GitHub
-            url: 'https://github.com/tunho/squat-knee-residual-correction'
-        - title: Thyroid Supplement CDSS
-          text: 'A clinical decision-support service that judges the safety and evidence of supplement use for thyroid patients with a deterministic rule engine, using an LLM only to generate natural-language explanations after the decision.'
-          feature_icon: check
-          features:
-            - 'Safety engine: 24 categories / 34 rules, with CRITICAL warnings blocked before the decision'
-            - 'Reproducible, traceable 6-class deterministic decisions, with every decision written to a JSONL audit log'
-            - 'Integrates PubMed and MFDS public data; Docker/Render deployment with GitHub Actions CI'
+            text: Project details
+            url: /en/research/residual-correction/
+        - title: "Atypical femoral fracture detection system"
+          text: "I built the DICOM viewer and served the lab’s detection models through FastAPI so suspected lesions could be reviewed on the original X-ray."
+          image: proj-aff.png
+          button:
+            text: Project details
+            url: /en/research/aff-system/
+        - title: "Thyroid supplement decision support"
+          text: "I connected PubMed evidence retrieval to a rule engine that evaluates patient and supplement information. A language model explains the resulting decision."
           image: proj-thyroid.png
           button:
-            text: View on GitHub
-            url: 'https://github.com/tunho/thyroid-supplement-cdss'
+            text: Project details
+            url: /en/research/thyroid-cdss/
 
     design:
       # Section background color (CSS class)
       css_class: 'bg-gray-100 dark:bg-gray-900'
 
+  - block: markdown
+    id: more-projects
+    content:
+      title: "More projects"
+      text: |
+        - **AIGO farmland mapping.** I was part of the capstone team that matched building footprints from drone imagery with cadastral and registry records. The team narrowed 295 buildings on farmland to 147 candidates for field inspection. [Team project](https://github.com/tunho/aigo-farmland-building-detection)
+
+        - **WikIR search engine.** For an information retrieval course, I built a positional index over 369,721 English Wikipedia documents and implemented BM25 ranking and RM3 query expansion. [Search code](https://github.com/tunho/ir_project/blob/main/irsearch/searcher.py)
+
+        - **Healthcare RAG.** In a nursing-school collaboration, I adapted hierarchical document retrieval to find supporting material for answers to nursing questions.
+
+        - **Confidence-Gated Reflection.** I implemented a loop that uses a model’s self-reported confidence and a fixed iteration budget to decide whether to revise an answer. [Implementation](https://github.com/tunho/agentic-cgr/blob/main/cgr/pattern.py)
+
   - block: features
     id: experience
     content:
       title: 'Experience'
-      text: 'A journey of creating value through data and code.'
       items:
         - name: 'Undergraduate Researcher in Medical AI'
           icon: beaker
           description: |
-            JBNU MacsLAB · Medical AI Laboratory (Jul 2025 – Present)  
-            • OOD (out-of-distribution) safety research — accepted at KIISE 2026  
-            • Knee-angle residual-correction research — in preparation for IEEE JBHI  
-            • Built AFF diagnosis web system · read and presented deep-learning papers
+            Since 2025 I have studied error and uncertainty in pose estimation and developed tools for medical image review at MacsLAB, Jeonbuk National University.
     design:
       spacing:
         padding: ['6rem', 0, 0, 0]

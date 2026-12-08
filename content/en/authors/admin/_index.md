@@ -30,9 +30,7 @@ organizations:
     url: https://jbnu.macs.or.kr/ko/
 
 # Short bio (displayed in user profile at end of posts)
-bio:
-  An undergraduate researcher at Jeonbuk National University, connecting two AI research tracks —
-  Medical Computer Vision (CV) and LLM·RAG — through full-stack development.
+bio: "Undergraduate researcher at MacsLAB studying selective calibration of knee angles and the detection of unfamiliar movements."
 
 # Social Networking
 profiles:
@@ -44,17 +42,14 @@ profiles:
   - icon: brands/linkedin
     url: https://linkedin.com/in/준호-이-05a711310
   - icon: academicons/cv
-    url: /resume-en.pdf
-    label: resume
+    url: https://tunho.github.io/resume-en.pdf
+    label: Earlier CV (Korean PDF)
 
 highlight_name: true
 
 website: 'https://tunho.github.io/'
 ---
 
-Junho Lee is an undergraduate researcher in the Department of Computer & Artificial Intelligence at **Jeonbuk National University (JBNU)**, working at **MacsLAB (Medical AI Laboratory)** along two research tracks:
+I’m Junho Lee, an undergraduate researcher at MacsLAB in the Department of Computer & Artificial Intelligence at Jeonbuk National University. I study when to correct a joint angle estimated from a single camera and when to trust the original measurement.
 
-- **Medical Computer Vision (CV)** — lesion detection and pose estimation from DICOM medical images
-- **LLM · RAG** — clinical decision support that retrieves, judges, and explains evidence (CDSS)
-
-On top of these, he brings **FastAPI · Vue 3 · AWS** full-stack skills to turn research into working products.
+[Research projects](/en/research/) · [More projects](/en/#more-projects)

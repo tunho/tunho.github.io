@@ -24,19 +24,29 @@ main:
     weight: 40
 
   - parent: project
-    name: AFF Diagnosis System
-    url: 'https://github.com/tunho/aff-diagnosis-system'
+    name: "WACV 2027"
+    pageRef: /research/selective-calibration
     weight: 41
 
   - parent: project
-    name: Knee-Angle Residual Correction
-    url: 'https://github.com/tunho/squat-knee-residual-correction'
+    name: "Detecting unfamiliar squat movements"
+    pageRef: /research/squat-ood
     weight: 42
 
   - parent: project
-    name: Thyroid Supplement CDSS
-    url: 'https://github.com/tunho/thyroid-supplement-cdss'
+    name: "Earlier work on knee-angle residual correction"
+    pageRef: /research/residual-correction
     weight: 43
+
+  - parent: project
+    name: "Atypical femoral fracture detection system"
+    pageRef: /research/aff-system
+    weight: 44
+
+  - parent: project
+    name: "Thyroid supplement decision support"
+    pageRef: /research/thyroid-cdss
+    weight: 45
 
   - name: Additional Information
     identifier: resources
